@@ -1,5 +1,10 @@
 ## Hi there 👋
+I'm Colin, a Software Engineer with a background in Finance. I'm always open to new opportunities to build cool applications.
 
+- I'm interested in Fintech and mobile app development.
+- I'm currently improving my skills in PostgreSql, React, and Python.
+
+Check out my website: (https://colinchristophe.ca/)
 <!--
 **Colin-C32/Colin-C32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
